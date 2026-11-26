@@ -37,8 +37,6 @@ All quantities used by the optimization are computed **exactly**, with Python in
 - [Repository layout](#repository-layout)
 - [Tests](#tests)
 - [Conventions and limitations](#conventions-and-limitations)
-- [Citation](#citation)
-- [Authors](#authors)
 
 ---
 
